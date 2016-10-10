@@ -15,4 +15,4 @@ You can also provide as first argument the path of the folder containing your da
 
 You can also add to this as second argument the ID of a measurement and this will be displayed first.
 
-[STSviewer GUI]
+[[STSviewer GUI]]
