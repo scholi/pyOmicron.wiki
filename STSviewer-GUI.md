@@ -1,1 +1,1 @@
-[[https://github.com/scholi/pyOmicron/doc/Capture1.png]]
+[[https://github.com/scholi/pyOmicron/blob/master/doc/Capture1.png]]
